@@ -19,7 +19,6 @@ DB_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "events.db")
 TG_TOKEN = os.getenv("TG_TOKEN")
 TG_CHAT = os.getenv("TG_CHAT")
 
-# Email (Gmail by default). Use an App Password, never your real password.
 SMTP_HOST = os.getenv("SMTP_HOST", "smtp.gmail.com")
 SMTP_PORT = int(os.getenv("SMTP_PORT", "465"))
 SMTP_USER = os.getenv("SMTP_USER")
